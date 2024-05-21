@@ -3,4 +3,4 @@ Vani Agrawal (706302253)
 Dhakshina Ilango (306299832)
 
 ## Installation: 
-Run each cell in the Jupyter Notebook Project3.ipynb with IRkernel
+Run each cell in the Jupyter Notebook Project3.ipynb
